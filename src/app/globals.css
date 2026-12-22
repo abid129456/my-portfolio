@@ -2041,7 +2041,7 @@ body::before {
   animation: ambient-drift 28s ease-in-out infinite alternate;
 }
 
-.site-header,
+.site-header { position: sticky; top: 0; z-index: 20; }
 main,
 .site-footer { position: relative; z-index: 1; }
 
