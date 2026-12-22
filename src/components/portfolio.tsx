@@ -418,7 +418,7 @@ export default function Portfolio() {
                 Get in touch
                 <ArrowUpRight size={16} aria-hidden="true" />
               </a>
-              <a className="button button-quiet" href="/files/resume.pdf" download>
+              <a className="button button-quiet" href="/resume/abid-hasan-resume.pdf" download>
                 Download Resume
                 <Download size={16} aria-hidden="true" />
               </a>
@@ -462,7 +462,7 @@ export default function Portfolio() {
             </div>
 
             <div className="visual-caption">
-              <span className="font-bold">Rangpur, Bangladesh</span>
+              <span className="font-bold">Rangpur,Dhaka,Bangladesh</span>
 
               
             </div>
