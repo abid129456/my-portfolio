@@ -4,7 +4,7 @@ const WINDOW_MS = 15 * 60 * 1000;
 const MAX_REQUESTS = 5;
 const entries = new Map<string, RateLimitEntry>();
 
-/** Process-local fallback limiter. Use a shared edge or KV limiter for multi-instance deployments. */
+
 export function checkContactRateLimit(key: string, now = Date.now()): number | null {
   if (entries.size >= 10_000) {
     for (const [entryKey, entry] of entries) {
